@@ -4,6 +4,7 @@ Model Context Protocol server for **FXpeek** historical reference exchange rates
 
 [![Jenpo/fxpeek-mcp MCP server](https://glama.ai/mcp/servers/Jenpo/fxpeek-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Jenpo/fxpeek-mcp)
 [![fxpeek MCP connector](https://glama.ai/mcp/connectors/io.github.Jenpo/fxpeek/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Jenpo/fxpeek)
+[![Listed on chen.media/mcp](https://chen.media/mcp/badge/github-jenpo-fxpeek.svg)](https://chen.media/mcp/github-jenpo-fxpeek)
 
 - Hosted endpoint: `https://fxpeek.com/api/mcp` (Streamable HTTP) — connect to it directly if your client supports remote servers.
 - This repo ships `index.js`, a dependency-free stdio bridge to that endpoint, so local clients and directory evaluations have something to build and run.
